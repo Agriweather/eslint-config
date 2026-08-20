@@ -39,12 +39,5 @@
     "yaml",
     "toml",
     "xml"
-  ],
-
-  // GitHub Copilot Chat commit message generation instructions
-  "github.copilot.chat.commitMessageGeneration.instructions": [
-    {
-      "text": "Write commit messages in English using imperative mood, using Conventional Commits format (e.g., 'feat: add new feature', 'fix: resolve bug'). Focus on the 'what' and 'why' of the change, not the 'how'. Avoid generic messages like 'update code' or 'fix bug'."
-    }
   ]
 }

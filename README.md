@@ -118,36 +118,38 @@ export default agriweather()
 import agriweather from '@agriweather/eslint-config'
 
 export default agriweather({
-  // 專案類型。'lib' 代表函式庫，預設為 'app'
+  /** 專案類型。'lib' 代表函式庫，預設為 'app' */
   type: 'lib',
 
-  // Flat config 不再支援 `.eslintignore`，請改用 `ignores`
-  // 選項（第一個引數）中的 `ignores` 會被視為全域忽略
-  // 並會**擴充**設定的預設忽略，而非覆蓋
-  // 也可以傳入函式來修改預設忽略
+  /**
+   * Flat config 不再支援 `.eslintignore`，請改用 `ignores`
+   * 選項（第一個引數）中的 `ignores` 會被視為全域忽略
+   * 並會**擴充**設定的預設忽略，而非覆蓋
+   * 也可以傳入函式來修改預設忽略
+   */
   ignores: [
     '**/fixtures',
     // ...globs
   ],
 
-  // 解析 `.gitignore` 取得忽略清單，預設開啟
+  /** 解析 `.gitignore` 取得忽略清單，預設開啟 */
   gitignore: true,
 
-  // 啟用風格格式化規則
+  /** 啟用風格格式化規則 */
   stylistic: true,
 
-  // 或自訂風格規則
+  /** 或自訂風格規則 */
   stylistic: {
     indent: 2, // 4, or 'tab'
     quotes: 'single', // or 'double'
     braceStyle: 'stroustrup', // '1tbs', or 'allman'
   },
 
-  // TypeScript 和 Vue 會自動偵測，也可以明確啟用：
+  /** TypeScript 和 Vue 會自動偵測，也可以明確啟用： */
   typescript: true,
   vue: true,
 
-  // 停用 jsonc 和 yaml 支援
+  /** 停用 jsonc 和 yaml 支援 */
   jsonc: false,
   yaml: false,
 })
@@ -163,16 +165,11 @@ export default agriweather({
   // agriweather 設定
 })
   .append({
-    // 也可以附加規則，會與前面的設定合併
+    /** 也可以附加規則，會與前面的設定合併 */
     files: ['**/*.ts'],
     rules: {},
   })
   .append({
-    // 或覆蓋前一個設定，會被取代
-    rules: {},
-  })
-  .append({
-    // 也可以附加設定，會與前一個合併
     files: ['**/*.vue'],
     rules: {},
   })

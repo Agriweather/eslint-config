@@ -36,6 +36,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest",
     "check": "pnpm lint && pnpm typecheck && pnpm test --run",
+    "update-actions": "actionspack update",
     "release": "bumpp",
     "prepack": "pnpm build"
   },
@@ -52,6 +53,7 @@
   "devDependencies": {
     "@eslint/config-inspector": "catalog:dev",
     "@types/node": "catalog:dev",
+    "actionspack": "catalog:dev",
     "bumpp": "catalog:dev",
     "eslint": "catalog:peer",
     "eslint-plugin-erasable-syntax-only": "catalog:dev",

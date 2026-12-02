@@ -17,6 +17,7 @@ catalogs:
   dev:
     '@eslint/config-inspector': ^3.5.0
     '@types/node': ^26.6.11
+    actionspack: ^0.1.5
     bumpp: ^12.3.0
     eslint-plugin-erasable-syntax-only: ^0.7.3
     eslint-plugin-format: ^2.0.1

@@ -7,6 +7,7 @@ export default agriweather({
   typescript: {
     erasableOnly: true,
   },
+  antislop: true,
   markdown: {
     overrides: {
       'no-dupe-keys': 'off',
